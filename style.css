@@ -1,0 +1,179 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3e2723;
+  background-color: #faf3ec;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #3e2723;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #faf3ec;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #d7a86e;
+}
+
+.nav a {
+  color: #faf3ec;
+  text-decoration: none;
+  margin-left: 30px;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #d7a86e;
+}
+
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 70px 60px;
+  background-color: #f0e2d0;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 34px;
+  background-color: #a0522d;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 17px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+  background-color: #7b3f1d;
+  transform: scale(1.05);
+}
+
+.hero-image img {
+  width: 420px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(62, 39, 35, 0.25);
+}
+
+
+.menu {
+  padding: 60px;
+  text-align: center;
+}
+
+.menu h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  width: 280px;
+  box-shadow: 0 5px 15px rgba(62, 39, 35, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(62, 39, 35, 0.2);
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card .desc {
+  font-size: 15px;
+  color: #7a6a5f;
+  margin-bottom: 20px;
+  min-height: 40px;
+}
+
+.card .price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #a0522d;
+}
+
+
+.footer {
+  padding: 25px;
+  text-align: center;
+  background-color: #3e2723;
+  color: #faf3ec;
+  font-size: 15px;
+}
+
+
+@media (max-width: 800px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .nav a {
+    margin: 0 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu {
+    padding: 40px 20px;
+  }
+}
